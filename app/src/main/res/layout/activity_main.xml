@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nhập phân số 1"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/edtTu1_103"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tử số 1"
+            android:inputType="number"/>
+
+        <EditText
+            android:id="@+id/edtMau1_103"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mẫu số 1"
+            android:inputType="number"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nhập phân số 2"
+            android:textStyle="bold"
+            android:paddingTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edtTu2_103"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tử số 2"
+            android:inputType="number"/>
+
+        <EditText
+            android:id="@+id/edtMau2_103"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mẫu số 2"
+            android:inputType="number"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp">
+
+            <Button
+                android:id="@+id/btnCong103"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Cộng"/>
+
+            <Button
+                android:id="@+id/btnTru103"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Trừ"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnNhan103"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Nhân"/>
+
+            <Button
+                android:id="@+id/btnChia103"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Chia"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnToiGian103"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rút gọn sp1"/>
+
+        <TextView
+            android:id="@+id/tvKetQua103"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:text="Kết quả sẽ hiển thị tại đây"/>
+    </LinearLayout>
+</ScrollView>
